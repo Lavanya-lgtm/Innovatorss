@@ -17,8 +17,9 @@ def predict():
     ir=request.args.get('ir')
     ir=int(ir)
     data=[[ir]]
-    result=ai.predict(data)[]
+    result=ai.predict(data)
     return result
 
 if(__name__)=="__main__":
+
     app.run(host='0.0.0.0',port=3000)
